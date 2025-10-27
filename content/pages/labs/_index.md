@@ -16,8 +16,8 @@ General Information about the MIT Ocean Engineering Teaching Laboratory (OETL) (
 
 In Labs 1-6, students construct and test a SeaPerch II Remotely Operated Vehicle (ROV).
 
-- [SeaPerch](https://seagrant.mit.edu/2011/05/05/sea-perch-institute-challenge/): The Sea Grant SeaPerch site contains general information on how to build the smaller unit with links to other helpful information.
-- [SeaPerch II](https://seagrant.mit.edu/seaperch2/): SeaPerch II is a slightly more advanced design than the SeaPerch I. This is the one we will be designing in class; its instructions are modifications to the SeaPerch I.
+- {{% resource_link "516a3dda-66fc-4f3c-b082-554063fd7643" "SeaPerch" %}}: The Sea Grant SeaPerch site contains general information on how to build the smaller unit with links to other helpful information.
+- {{% resource_link "dfb2e24d-d0fc-468d-a313-154f66276497" "SeaPerch II" %}}: SeaPerch II is a slightly more advanced design than the SeaPerch I. This is the one we will be designing in class; its instructions are modifications to the SeaPerch I.
 
 ### Testing at the MIT Boat House (Charles River)
 
