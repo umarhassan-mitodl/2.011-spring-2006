@@ -5,8 +5,6 @@ description: This file contains the solutions to the questions asked in the home
 file: /courses/2-011-introduction-to-ocean-science-and-engineering-spring-2006/fcc6a7054a11caa29110da7dab5c8f09_hw7_soln.pdf
 file_size: 371756
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

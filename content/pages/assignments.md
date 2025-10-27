@@ -2,8 +2,6 @@
 content_type: page
 description: Assignments section contains the problem exercises and solutions to few
   of the exercises.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection

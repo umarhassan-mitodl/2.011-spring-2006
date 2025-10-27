@@ -5,8 +5,6 @@ description: This file contains notes for What is a vortex?, Tornados and Water 
 file: /courses/2-011-introduction-to-ocean-science-and-engineering-spring-2006/99a66f4f41c6bc48b1b6225a1c696f90_vorticity.pdf
 file_size: 496824
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

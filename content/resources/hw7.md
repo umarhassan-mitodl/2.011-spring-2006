@@ -4,8 +4,6 @@ description: This file contains the questions asked for homework 7.
 file: /courses/2-011-introduction-to-ocean-science-and-engineering-spring-2006/46f5562c35b5ae62ec9608a0445e15c1_hw7.pdf
 file_size: 64008
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

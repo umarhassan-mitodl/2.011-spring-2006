@@ -6,8 +6,6 @@ description: This file contains notes for Geostrophic Balance (Horizontal), Hydr
 file: /courses/2-011-introduction-to-ocean-science-and-engineering-spring-2006/47a035a6428b728e53a08fc183bce9f3_geostrophic.pdf
 file_size: 451011
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

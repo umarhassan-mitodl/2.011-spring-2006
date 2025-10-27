@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-011-introduction-to-ocean-science-and-engineering-spring-2006/073d1246f6aac0102c6b29e0bfdfa5bc_hw5_sonar_leonar.pdf
 file_size: 501162
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

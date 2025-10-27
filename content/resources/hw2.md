@@ -4,8 +4,6 @@ description: This file contains exercise questions for the topics covered in the
 file: /courses/2-011-introduction-to-ocean-science-and-engineering-spring-2006/f06398b6ec94056c7213899d7bc23121_hw2.pdf
 file_size: 128382
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

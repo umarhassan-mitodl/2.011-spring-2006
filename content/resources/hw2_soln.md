@@ -5,8 +5,6 @@ description: This file contains the solutions to the exercise questions asked in
 file: /courses/2-011-introduction-to-ocean-science-and-engineering-spring-2006/2f5f343e7e909861a07945a9b5f4f018_hw2_soln.pdf
 file_size: 106429
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
